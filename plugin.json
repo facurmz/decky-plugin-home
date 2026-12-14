@@ -1,0 +1,10 @@
+{
+  "name": "No Family Library",
+  "author": "facurmz",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["steam-families", "home", "filter"],
+    "description": "Hide borrowed Steam Family games from the Gaming Mode Home carousel."
+  }
+}
